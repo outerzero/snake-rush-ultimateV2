@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#080d18">
+<title>Snake Rush Ultimate</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<main class="container">
+  <header>
+    <h1>🐍 SNAKE RUSH</h1>
+    <p>ULTIMATE ARCADE EDITION</p>
+  </header>
+
+  <section class="stats">
+    <div>SCORE <b id="score">0</b></div>
+    <div>COINS <b id="coins">0</b></div>
+    <div>LEVEL <b id="level">1</b></div>
+    <div>TIME <b id="time">60</b></div>
+  </section>
+
+  <canvas id="board" width="400" height="400"></canvas>
+
+  <div class="controls">
+    <select id="mode">
+      <option value="classic">Classic</option>
+      <option value="time">Time Attack</option>
+      <option value="daily">Daily Challenge</option>
+    </select>
+    <select id="skin">
+      <option value="green">Green</option>
+      <option value="blue">Blue - 50 coins</option>
+      <option value="purple">Purple - 100 coins</option>
+      <option value="gold">Gold - 200 coins</option>
+    </select>
+  </div>
+
+  <div class="buttons">
+    <button id="start">▶ START</button>
+    <button id="pause">⏸ PAUSE</button>
+    <button id="shield">🛡️ SHIELD</button>
+    <button id="music">🔊 SOUND</button>
+  </div>
+
+  <div class="arrows">
+    <button data-dir="up">⬆️</button>
+    <button data-dir="left">⬅️</button>
+    <button data-dir="down">⬇️</button>
+    <button data-dir="right">➡️</button>
+  </div>
+
+  <section class="panels">
+    <article>
+      <h3>🏆 LEADERBOARD</h3>
+      <ol id="leaderboard"><li>Loading...</li></ol>
+    </article>
+
+    <article>
+      <h3>📅 DAILY CHALLENGE</h3>
+      <p id="daily">Eat 10 foods today!</p>
+      <p id="dailyProgress">Progress: 0/10</p>
+    </article>
+
+    <article>
+      <h3>🏅 ACHIEVEMENTS</h3>
+      <ul id="achievements"></ul>
+    </article>
+
+    <article>
+      <h3>⚔️ MULTIPLAYER</h3>
+      <input id="playerName" maxlength="16" placeholder="Your player name">
+      <input id="room" maxlength="20" placeholder="Room code">
+      <button id="join">JOIN ROOM</button>
+      <p id="opponent">Not connected</p>
+    </article>
+  </section>
+
+  <p id="status">Ready to play?</p>
+</main>
+
+<div id="modal" class="modal">
+  <div class="modal-content">
+    <h2 id="modalTitle">SNAKE RUSH</h2>
+    <p id="modalText">Ready for the challenge?</p>
+    <button id="modalButton">PLAY GAME</button>
+  </div>
+</div>
+
+<script type="module" src="main.js"></script>
+</body>
+</html>
