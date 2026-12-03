@@ -1,3 +1,7 @@
+<p align="center">
+  <img src="snake-rush-logo.svg" alt="Snake Rush Ultimate" width="600">
+</p>
+
 # 🐍 Snake Rush Ultimate
 
 A modern arcade Snake game built with C, WebAssembly,
